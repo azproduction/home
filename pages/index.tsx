@@ -645,12 +645,16 @@ const Index = () => (
                                             Lead a team of 5 on a React&nbsp;Native mobile application within a
                                             25-engineer organization (4 teams), working toward the initial product
                                             release. Designed and shipped a federated GraphQL schema spanning 4 services
-                                            as the cross-team contract layer. Maintain the GraphQL/BFF layer and a chain
-                                            indexer, and author the company-wide AI agent development playbook —
+                                            as the cross-team contract layer, and own the GraphQL/BFF layer. Drove the
+                                            chain-indexer direction end to end: authored an offline-first event-log
+                                            architecture, made the cost and trade-off case against the platform
+                                            alternative (77% lower cost at 1M users), and led the migration from
+                                            SubQuery to an on-device Rust core sdk, de-risked with parity tooling and
+                                            mainnet runs. Authored the company-wide AI agent development playbook —
                                             containerized Claude&nbsp;Code, in-house skills and rule packs, test-gated
                                             delegation, and the #ai-workbench channel. Extended the ADR stack with
                                             AI-governance and npm supply-chain ADRs. Tech: React&nbsp;Native,
-                                            TypeScript, GraphQL Federation, Node.js, Temporal, Postgres.
+                                            TypeScript, Rust, GraphQL Federation, Node.js, Temporal, Postgres.
                                         </p>
                                     </div>
                                 </div>
