@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Renders cv/cv.md into public/Mikhail-Davydov-CV.pdf.
+// Renders cv/cv.md into public/Mikhail-Davydov-CV.pdf (or the given input and output paths).
 // The layout mimics the original Google Docs CV. Fails if the PDF exceeds MAX_PAGES.
 // Runs directly with Node 24 type stripping: `node scripts/build-cv.ts`.
 import {readFile, writeFile, mkdir} from 'node:fs/promises';
@@ -9,8 +9,10 @@ import {marked} from 'marked';
 import puppeteer from 'puppeteer';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const SRC = resolve(root, 'cv/cv.md');
-const OUT_PDF = resolve(root, 'public/Mikhail-Davydov-CV.pdf');
+// Optional arguments: `node scripts/build-cv.ts [input.md] [output.pdf]`.
+const [srcArg, outArg] = process.argv.slice(2);
+const SRC = srcArg ? resolve(srcArg) : resolve(root, 'cv/cv.md');
+const OUT_PDF = outArg ? resolve(outArg) : resolve(root, 'public/Mikhail-Davydov-CV.pdf');
 const MAX_PAGES = 2;
 
 const css = `
@@ -57,7 +59,11 @@ li { margin: 0; }
 
 function countPages(pdf: Uint8Array): number {
     // Page objects are "/Type /Page"; the page tree root is "/Type /Pages".
-    return (Buffer.from(pdf).toString('latin1').match(/\/Type\s*\/Page(?!s)/g) ?? []).length;
+    return (
+        Buffer.from(pdf)
+            .toString('latin1')
+            .match(/\/Type\s*\/Page(?!s)/g) ?? []
+    ).length;
 }
 
 const escapeHtml = (text: string): string =>
@@ -72,8 +78,8 @@ marked.use({
         text(token) {
             if ('tokens' in token && token.tokens) return this.parser.parseInline(token.tokens);
             return keepHyphenatedWords('escaped' in token && token.escaped ? token.text : escapeHtml(token.text));
-        },
-    },
+        }
+    }
 });
 
 // Wraps each job (an h3 and everything up to the next heading) in <section class="job">.
@@ -110,7 +116,7 @@ async function main(): Promise<void> {
         const pages = countPages(pdf);
         console.log(`CV: ${OUT_PDF} (${pages} page${pages === 1 ? '' : 's'}, ${(pdf.length / 1024).toFixed(1)} KiB)`);
         if (pages > MAX_PAGES) {
-            console.error(`CV is ${pages} pages, the limit is ${MAX_PAGES}. Shorten cv/cv.md.`);
+            console.error(`CV is ${pages} pages, the limit is ${MAX_PAGES}. Shorten ${SRC}.`);
             process.exitCode = 1;
         }
     } finally {

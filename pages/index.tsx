@@ -186,13 +186,13 @@ const Index = () => (
                                         <p>
                                             I shape how my company builds software with AI agents: I wrote the
                                             company-wide AI development playbook and the AI governance ADRs, and I help
-                                            teams across the organization adopt them. My part is the questions, the
-                                            briefs, and the judgment; agents do the building. A recent example: a 3-day
-                                            indexer evaluation — deep-dives into the alternative, a 14-stage prototype
-                                            from the Rust core to the phone, load tests, and a cost model the CTO made
-                                            his decision on. I treat agent time as a budget: after measuring what
-                                            reviewers actually caught, I cut the default review panel from 5 agents to
-                                            2.
+                                            teams across the organization adopt them. I build with agents: I set the
+                                            design and the brief, they write most of the code, and I review and own what
+                                            ships. A recent example: a 3-day indexer evaluation — deep-dives into the
+                                            alternative, a 14-stage prototype from the Rust core to the phone, load
+                                            tests, and a cost model the CTO made his decision on. I treat agent time as
+                                            a budget: after measuring what reviewers actually caught, I cut the default
+                                            review panel from 5 agents to 2.
                                         </p>
                                         <p>
                                             Every agent works in an isolated container and gets only what its task needs
@@ -498,13 +498,16 @@ const Index = () => (
                                             />
                                         </svg>
                                     </div>
-                                    <div className='title'>Security & Supply Chain</div>
+                                    <div className='title'>Security & Safeguards</div>
                                     <div className='text'>
                                         <p>
-                                            Wrote the company-wide npm supply-chain policy: a private Nexus, Snyk with
-                                            alerts, checks in CI, and Renovate with a 7-day minimum release age. AI
-                                            agents run only in containers. Used to working under SOC2, GDPR, and PCI
-                                            rules.
+                                            I design for the day someone, or something, gets it wrong. Every signature
+                                            in our app goes through a policy check and a clear preview, so the user sees
+                                            exactly what they approve, even on screens a designer built with AI. I audit
+                                            key management and signing against the design, give every service token only
+                                            the permissions it needs, and keep rate limits fair per user. I also wrote
+                                            the company-wide npm supply-chain policy. Used to working under SOC2, GDPR,
+                                            and PCI rules.
                                         </p>
                                     </div>
                                 </div>
@@ -686,9 +689,11 @@ const Index = () => (
                                             Led the company-wide design system: 40 developers in 6 of 8 teams, 9/10
                                             satisfaction. Led a GraphQL initiative for ~80 developers that cut API
                                             documentation lookup from 30 to 5 minutes and replaced 7 duplicated
-                                            endpoints. Architecture for ARRIVAL factories, robofacturing design, and
-                                            DSL. Wrote ADRs that affected all engineering teams. Tech: TypeScript,
-                                            Node.js, React, GraphQL.
+                                            endpoints. Built an online IDE for the in-house assembly language: a
+                                            debugger like Chrome DevTools, with stepping and state inspection, used by
+                                            engineers, integrators, and factory staff. Architecture for ARRIVAL
+                                            factories and robofacturing design. Wrote ADRs that affected all engineering
+                                            teams. Tech: TypeScript, Node.js, React, GraphQL.
                                         </p>
                                     </div>
                                 </div>
