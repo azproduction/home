@@ -44,6 +44,9 @@ h3 + p { break-after: avoid; }
 h2 + h3 + p { margin-bottom: 14.55pt; } /* the first job has a taller gap in the original */
 h3 + p a { text-decoration: none; }
 
+/* A job (title, company line, highlights) never splits across pages; it moves to the next page whole. */
+.job { break-inside: avoid; }
+
 /* Highlights: one per line, no bullets, no indent, no gaps */
 ul { list-style: none; padding: 0; }
 li { margin: 0; }
@@ -73,9 +76,16 @@ marked.use({
     },
 });
 
+// Wraps each job (an h3 and everything up to the next heading) in <section class="job">.
+const wrapJobs = (html: string): string =>
+    html
+        .split(/(?=<h[23][\s>])/)
+        .map((chunk) => (chunk.startsWith('<h3') ? `<section class="job">${chunk}</section>` : chunk))
+        .join('');
+
 async function renderHtml(): Promise<string> {
     const md = await readFile(SRC, 'utf8');
-    const body = await marked.parse(md, {gfm: true, breaks: true});
+    const body = wrapJobs(await marked.parse(md, {gfm: true, breaks: true}));
     return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Mikhail Davydov — CV</title><style>${css}</style></head><body>${body}</body></html>`;
 }
 
