@@ -35,3 +35,9 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# generated from cv/cv.md by scripts/build-cv.ts
+/public/Mikhail-Davydov-CV.pdf
+
+# typescript
+*.tsbuildinfo

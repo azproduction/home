@@ -5,9 +5,9 @@
 name: Deploy Next.js site to Pages
 
 on:
-  # Runs on pushes targeting the default branch
+  # Builds on every branch push (catches CV/build breakage early); only main deploys.
   push:
-    branches: ["main"]
+    branches: ["**"]
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
@@ -18,9 +18,9 @@ permissions:
   pages: write
   id-token: write
 
-# Allow one concurrent deployment
+# One run per branch; branch builds never cancel a main deployment.
 concurrency:
-  group: "pages"
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -50,7 +50,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: "18" # Updated to the latest LTS version
+          node-version-file: ".nvmrc"
           cache: ${{ steps.detect-package-manager.outputs.manager }}
       - name: Setup Pages
         uses: actions/configure-pages@v5
@@ -72,17 +72,30 @@ jobs:
             ${{ runner.os }}-nextjs-${{ hashFiles('**/package-lock.json', '**/yarn.lock') }}-
       - name: Install dependencies
         run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
-      - name: Build with Next.js
-        run: ${{ steps.detect-package-manager.outputs.runner }} next build
-      - name: Static HTML export with Next.js
-        run: ${{ steps.detect-package-manager.outputs.runner }} next export
+      - name: Install Chrome and fonts for CV rendering
+        run: |
+          npx puppeteer browsers install chrome
+          # Liberation Sans is metric-compatible with Arial, so line breaks match the local (macOS) render.
+          sudo apt-get update && sudo apt-get install -y fonts-liberation
+          # Ubuntu 24.04 restricts unprivileged user namespaces, which Chrome's sandbox needs.
+          # Lift it on this ephemeral runner instead of running Chrome with --no-sandbox.
+          echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns
+      - name: Build CV PDF and static site
+        # prebuild renders cv/cv.md -> public/Mikhail-Davydov-CV.pdf (fails if > 2 pages), then next build && next export
+        run: npm run build
+      - name: Upload CV PDF (for review)
+        uses: actions/upload-artifact@v4
+        with:
+          name: cv-pdf
+          path: public/Mikhail-Davydov-CV.pdf
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./out
 
-  # Deployment job
+  # Deployment job (main only)
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
