@@ -5,7 +5,7 @@ export default function Document() {
     return (
         <Html>
             <Head>
-                <title>Mikhail Davydov &mdash; Staff Frontend Engineer & Tech Leader</title>
+                <title>Mikhail Davydov &mdash; Staff Engineer & Tech Leader</title>
                 <meta name='format-detection' content='telephone=no' />
                 <meta name='description' content='Mikhail Davydov &mdash; Fullstack TypeScript/Node.js developer' />
                 <meta
