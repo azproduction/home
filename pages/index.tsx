@@ -3,6 +3,8 @@ import {SocialLinks} from '../src/components/SocialLinks';
 import {DownloadCv} from '../src/components/DownloadCv';
 import {ProfilePicture} from '../src/components/ProfilePicture/ProfilePicture';
 
+const yearsOfExperience = new Date().getFullYear() - 2006;
+
 const Index = () => (
     <Layout>
         <section className='section section-started'>
@@ -16,11 +18,11 @@ const Index = () => (
                         </div>
                         <div className='description'>
                             <p>
-                                Based in Berlin, I lead full-stack engineering teams — and the AI agents working
-                                alongside them. Both get the same discipline: clear scope, autonomy with guardrails, and
-                                verifiable signals over trust. The engineering underneath — TypeScript, React and
-                                React&nbsp;Native on the client, Node.js and federated GraphQL on the server — is what
-                                makes the verification real. I mentor engineers to get the same leverage.
+                                Based in Berlin, I lead full-stack engineering teams and the AI agents that work with
+                                them. Same rules for both: clear scope, freedom inside guardrails, and results I can
+                                check, not trust. I work across the whole stack with TypeScript, Rust, React,
+                                React&nbsp;Native, Node.js, and federated GraphQL, and I mentor engineers to work the
+                                same way.
                             </p>
                             <div className='social-links'>
                                 <SocialLinks />
@@ -33,7 +35,7 @@ const Index = () => (
                                 Based in <strong>Berlin</strong>
                             </li>
                             <li>
-                                Experience <strong>{new Date().getFullYear() - 2006}+ Years</strong>
+                                Experience <strong>{yearsOfExperience}+ Years</strong>
                             </li>
                             <li>
                                 Date of Birth <strong>02 April 1986</strong>
@@ -89,23 +91,6 @@ const Index = () => (
                             </div>
                             <div className='numbers-item'>
                                 <div className='icon'>
-                                    <a target='_blank' rel='noreferrer' href='https://speakerdeck.com/azproduction'>
-                                        <svg height='32' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'>
-                                            <path
-                                                fill='currentColor'
-                                                d='M176 0C123 0 80 43 80 96V256c0 53 43 96 96 96s96-43 96-96V96c0-53-43-96-96-96zM48 216c0-13.3-10.7-24-24-24s-24 10.7-24 24v40c0 89.1 66.2 162.7 152 174.4V464H104c-13.3 0-24 10.7-24 24s10.7 24 24 24h72 72c13.3 0 24-10.7 24-24s-10.7-24-24-24H200V430.4c85.8-11.7 152-85.3 152-174.4V216c0-13.3-10.7-24-24-24s-24 10.7-24 24v40c0 70.7-57.3 128-128 128s-128-57.3-128-128V216z'
-                                            />
-                                        </svg>
-                                    </a>
-                                </div>
-                                <div className='num'>13</div>
-                                <div className='title'>
-                                    Public <br />
-                                    Talks
-                                </div>
-                            </div>
-                            <div className='numbers-item'>
-                                <div className='icon'>
                                     <svg xmlns='http://www.w3.org/2000/svg' height='32' width='32' viewBox='0 0 56 56'>
                                         <path
                                             fill='currentColor'
@@ -126,35 +111,25 @@ const Index = () => (
                         <div className='profile-box'>
                             <div className='text'>
                                 <p>
-                                    My name is Mikhail Davydov. I am a Staff Engineer and Tech&nbsp;Leader working
-                                    across the full product stack — TypeScript, React and React&nbsp;Native on the
-                                    client, Node.js services and federated GraphQL on the server. My current focus is
-                                    compounding team output with AI: designing the environments, verification harnesses,
-                                    and review pipelines that let agents handle more of the keystrokes while engineers
-                                    stay in control of the outcome.
+                                    My name is Mikhail Davydov. I am a Staff Engineer and Tech&nbsp;Leader. I work
+                                    across the whole stack with TypeScript, Rust, React, React&nbsp;Native, Node.js, and
+                                    federated GraphQL. Right now my focus is making teams faster with AI: I build the
+                                    sandboxes, checks, and review pipelines that let agents write more of the code while
+                                    engineers stay in control of the result.
                                 </p>
                                 <p>
-                                    In 2014 I relocated to Germany and have since worked across four product companies
-                                    as a senior, principal, and staff engineer. I am equally comfortable in greenfield
-                                    work — shipping four generations of products at Matterway, or building a crypto
-                                    indexer and a cross-team GraphQL Federation Router in my current role — and in
-                                    brownfield migrations: React web to React&nbsp;Native + Expo, Webpack to Vite, Redux
-                                    to Zustand, each orchestrated with Claude&nbsp;Code under tight test coverage.
+                                    I moved to Germany in 2014 and have worked at four product companies since then, as
+                                    a senior, principal, and staff engineer. I have built products from scratch — four
+                                    generations of products at Matterway, and a crypto indexer and a cross-team GraphQL
+                                    Federation Router in my current role — and I have moved large existing codebases to
+                                    new platforms.
                                 </p>
                                 <p>
-                                    Mentorship and knowledge-sharing are central to how I operate. I have mentored 114+
-                                    engineers, taught JavaScript and web technologies for two years at Yandex Interface
-                                    School, and delivered 13 public talks at international conferences. Inside my
-                                    current company I created and run the #ai-workbench channel — shared tips, skills,
-                                    latest AI news, and working patterns reaching almost every developer on staff.
-                                </p>
-                                <p>
-                                    I treat AI agents the way a good manager treats a strong team. I hand them vision,
-                                    data, and tools, then place them in a sandbox they cannot break out of. I judge them
-                                    on verifiable signals — changes survive cross agent reviews, unit and integration
-                                    tests passing, UI interactions work correctly, screens match the design. The
-                                    technical depth stays with the humans. The leverage comes from trusting the signals,
-                                    not the prose.
+                                    I work with AI agents the way a good manager works with a strong team. I give them a
+                                    clear goal, data, and tools, and put them in a sandbox they cannot break out of.
+                                    Then I judge the result, not the agent&apos;s explanation: other agents review the
+                                    changes, unit and integration tests pass, the UI works, and the screens match the
+                                    design. The technical decisions stay with people.
                                 </p>
                                 <DownloadCv />
                             </div>
@@ -175,26 +150,9 @@ const Index = () => (
                         {/* Description */}
                         <div className='text'>
                             <p>
-                                As a Staff Engineer & Tech&nbsp;Leader I operate as the connective tissue between
-                                backend, design, dev-ops, legal, product, data, HR, and PR — ensuring cohesive execution
-                                and technical excellence. My core stack spans TypeScript, React, React&nbsp;Native,
-                                Node.js, and federated GraphQL, and I author the ADRs that outlive individual features —
-                                federation schema contracts, deprecation policy, sandbox and supply-chain boundaries.
-                                When the right answer spans two codebases, I'm the person the teams call.
-                            </p>
-                            <p>
-                                I contribute to critical architectural decisions, lead team-building and enablement
-                                initiatives, and run workshops, mentoring sessions, and the internal AI workbench that
-                                sets how we delegate to AI agents safely. Beyond internal work, I represent the company
-                                at public speaking engagements, author technical articles, and teach JavaScript and web
-                                technologies in both corporate and academic settings. As a maintainer of shared
-                                libraries, I keep components and coding standards aligned with industry best practices.
-                            </p>
-                            <p>
-                                Whether launching a project from the ground up or rescuing an established codebase —
-                                With an help of Claude Code I have orchestrated full migrations such as React web to
-                                React&nbsp;Native + Expo, Webpack to Vite, and Redux to Zustand — my goal is to deliver
-                                outstanding products that propel the company forward.
+                                I drive architecture decisions across teams, write the ADRs they build on, and build and
+                                mentor the teams that deliver them. I stay hands-on — today mostly through agents — so
+                                my decisions come from prototypes and benchmarks, not slides.
                             </p>
                         </div>
                         {/* Services */}
@@ -223,37 +181,42 @@ const Index = () => (
                                             />
                                         </svg>
                                     </div>
-                                    <div className='title'>AI Agent Management</div>
+                                    <div className='title'>Agentic Engineering</div>
                                     <div className='text'>
                                         <p>
-                                            I am not a Claude pair programmer — I am an agent manager. My role is to
-                                            enable the agents, protect the environment they run in, and verify their
-                                            results automatically. Several Claude&nbsp;Code instances run in parallel on
-                                            my watch, each in its own sandbox on its own branch; some work through the
-                                            night.
+                                            I shape how my company builds software with AI agents: I wrote the
+                                            company-wide AI development playbook and the AI governance ADRs, and I help
+                                            teams across the organization adopt them. My part is the questions, the
+                                            briefs, and the judgment; agents do the building. A recent example: a 3-day
+                                            indexer evaluation — deep-dives into the alternative, a 14-stage prototype
+                                            from the Rust core to the phone, load tests, and a cost model the CTO made
+                                            his decision on. I treat agent time as a budget: after measuring what
+                                            reviewers actually caught, I cut the default review panel from 5 agents to
+                                            2.
                                         </p>
                                         <p>
-                                            Protection is structural: each instance runs in a isolated execution
-                                            environment with an firewalled network and a filesystem it cannot read
-                                            outside its task. Tooling is in-house — 8 skills I authored, on-demand rule
-                                            packs, a memory MCP for long-running work, and Chrome, Playwright, and
-                                            iOS&nbsp;Simulator MCPs so tasks can be described in what a user sees rather
-                                            than which functions to call. Verification is automated: cross-agent
-                                            deliverable reviews, unit and integration tests in an isolated container,
-                                            visual diffs, and behaviour reproducible outside the session. Multi-agent
-                                            pipelines produce intermediate results I can check, so I am never reviewing
-                                            a single opaque patch at the end.
+                                            Every agent works in an isolated container and gets only what its task needs
+                                            — no secrets, no production access. Agents can open the app and click
+                                            through it like a real user, so a task is described by what the user sees,
+                                            not by which functions to call. Blind review is the default for every
+                                            developer: reviewer agents see only the code, never the author&apos;s
+                                            reasoning. On top of that we are rolling out a CI classifier that rates each
+                                            change by risk and picks the gate — AI review, strong AI review, one or two
+                                            human reviewers, or the whole team. Each job runs on the cheapest model that
+                                            does it well: screen reading and change classification run constantly, so
+                                            they use task-specific models at a fraction of Claude&apos;s cost, and
+                                            Claude does the reasoning. I test every skill against a run without it and
+                                            feed what we learn back in, so the skills, the rules, and the classifier
+                                            improve with use.
                                         </p>
                                         <p>
-                                            The outcomes are measurable. Developers ship 2–3× more features, hand off
-                                            shareable bug reproductions to other teams in under half an hour without
-                                            pausing their own work, and let agents close simple bugs or run long
-                                            research and migration tasks overnight. PR volume rises; the
-                                            verifiable-deliverables pipeline and peer AI reviews — driven by our team's
-                                            AI rule framework — hold the quality bar. A couple of minor incidents from
-                                            agent-generated code along the way, none of them sandbox escapes, all caught
-                                            by monitoring, each one folded back as a stronger safeguard. A fair price
-                                            for the productivity gain. <i>3+ years of hands-on experience.</i>
+                                            The result: about 3× more features shipped, measured by ticket volume and
+                                            time to production. Bug reproductions reach other teams in under half an
+                                            hour, and agents take simple bugs, research, and migrations overnight. More
+                                            PRs, same quality bar. We had a few minor incidents from agent-written code;
+                                            none escaped the sandbox, monitoring caught all of them, and each one became
+                                            a new safeguard.{' '}
+                                            <i>AI-assisted development since 2022, Claude&nbsp;Code since 2025.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -271,22 +234,19 @@ const Index = () => (
                                     <div className='title'>Architecture & Tech Leadership</div>
                                     <div className='text'>
                                         <p>
-                                            As a tech leader I act as the connective tissue between backend, design,
-                                            dev-ops, legal, product, data, HR, and PR — the person teams call when the
-                                            answer spans two codebases or crosses team boundaries. I author the ADRs
-                                            that outlive individual features: federation schema contracts, deprecation
-                                            policy, AI-governance policy, supply-chain boundaries, query-complexity
-                                            governance.
+                                            I work between backend, design, product, and security. Teams call me when
+                                            the answer spans two codebases or two teams. I write the ADRs the teams
+                                            build on: federation schema contracts, deprecation policy, AI governance,
+                                            the npm supply chain, query-complexity limits.
                                         </p>
                                         <p>
-                                            Across senior, principal, and staff roles in Germany I have led 8 teams and
-                                            shipped in both modes — greenfield (four generations of products at
-                                            Matterway; a crypto indexer and cross-team Federation Router in my current
-                                            role) and brownfield, where the hardest call is usually what not to rewrite.
+                                            In senior, principal, and staff roles in Germany I have led 8 teams. I have
+                                            built new products from scratch and worked on large existing codebases,
+                                            where the hardest decision is usually what not to rewrite.
                                         </p>
                                         <p>
-                                            I stay hands-on. The ADRs are load-bearing because I still write the code I
-                                            sign off on. <i>19+ years in the industry, 8 teams led.</i>
+                                            Every decision I sign off on, I could defend in code.{' '}
+                                            <i>{yearsOfExperience}+ years in the industry, 8 teams led.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -308,22 +268,20 @@ const Index = () => (
                                     <div className='title'>Mentorship & Enablement</div>
                                     <div className='text'>
                                         <p>
-                                            Mentorship and knowledge-sharing are central to how I operate, not a side
-                                            activity. I have mentored 114+ engineers across my teams, taught JavaScript
-                                            and web technologies for two years at Yandex Interface School, and delivered
-                                            13 public talks at international conferences.
+                                            Mentoring is a core part of my job, not a side activity. I have mentored
+                                            114+ engineers, taught JavaScript and web technologies for two years at
+                                            Yandex Interface School, and given 13 talks at conferences in Russia,
+                                            Europe, and India.
                                         </p>
                                         <p>
-                                            Inside my current company I created and run the #ai-workbench channel —
-                                            shared skills, rule packs, review patterns, and latest AI news — reaching
-                                            almost every developer on staff. I also maintain shared component libraries
-                                            and coding standards as the teaching artifacts people actually use day to
-                                            day, rather than as policy documents nobody reads.
+                                            In my current company I started and run the #ai-workbench channel, where we
+                                            share skills, rule packs, review patterns, and AI news; almost every
+                                            developer is in it. I also maintain shared component libraries and coding
+                                            standards — things people use every day, not documents nobody reads.
                                         </p>
                                         <p>
-                                            My bias is simple: short feedback loops, show rather than tell, and invest
-                                            in engineers who will outgrow me. Good mentorship is measured by what your
-                                            mentees ship after you stop reviewing.{' '}
+                                            My approach: short feedback loops, show instead of tell, and invest in
+                                            engineers who will grow past me.{' '}
                                             <i>114+ engineers mentored, 13 public talks.</i>
                                         </p>
                                     </div>
@@ -340,10 +298,71 @@ const Index = () => (
                                     <div className='title'>JavaScript/TypeScript</div>
                                     <div className='text'>
                                         <p>
-                                            Expert across modern ECMAScript and TypeScript — language internals,
-                                            type-system design, and large-scale refactors and framework migrations.
-                                            Equally at home in object-oriented and functional paradigms, on the client
-                                            and on the server. <i>19+ years of active work experience.</i>
+                                            Modern JavaScript and TypeScript in depth: how the language works, type
+                                            design, large refactors, and framework migrations. Object-oriented or
+                                            functional, client or server.{' '}
+                                            <i>{yearsOfExperience}+ years of work experience.</i>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className='services-col'>
+                                <div className='services-item'>
+                                    <div className='icon'>
+                                        <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 106 106' width='64'>
+                                            <defs>
+                                                <mask id='rust-logo-holes'>
+                                                    <rect x='-60' y='-60' width='120' height='120' fill='white' />
+                                                    {[0, 72, 144, 216, 288].map((angle) => (
+                                                        <circle
+                                                            key={angle}
+                                                            cy='-40'
+                                                            r='3'
+                                                            transform={`rotate(${angle})`}
+                                                        />
+                                                    ))}
+                                                </mask>
+                                            </defs>
+                                            <g
+                                                transform='translate(53, 53)'
+                                                fill='currentColor'
+                                                stroke='currentColor'
+                                                strokeLinejoin='round'>
+                                                <path
+                                                    transform='translate(0.5, 0.5)'
+                                                    strokeWidth='1'
+                                                    d='M -9,-15 H 4 C 12,-15 12,-7 4,-7 H -9 Z M -40,22 H 0 V 11 H -9 V 3 H 1 C 12,3 6,22 15,22 H 40 V 3 H 34 V 5 C 34,13 25,12 24,7 C 23,2 19,-2 18,-2 C 33,-10 24,-26 12,-26 H -35 V -15 H -25 V 11 H -40 Z'
+                                                />
+                                                <g mask='url(#rust-logo-holes)'>
+                                                    <circle r='43' fill='none' strokeWidth='9' />
+                                                    {Array.from({length: 32}, (_, i) => (
+                                                        <polygon
+                                                            key={i}
+                                                            strokeWidth='3'
+                                                            points='46,3 51,0 46,-3'
+                                                            transform={`rotate(${i * 11.25})`}
+                                                        />
+                                                    ))}
+                                                    {[0, 72, 144, 216, 288].map((angle) => (
+                                                        <polygon
+                                                            key={angle}
+                                                            strokeWidth='6'
+                                                            points='-7,-42 0,-35 7,-42'
+                                                            transform={`rotate(${angle})`}
+                                                        />
+                                                    ))}
+                                                </g>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    <div className='title'>Rust</div>
+                                    <div className='text'>
+                                        <p>
+                                            For me the language is a choice; the system design is the work. When our
+                                            core moved to Rust, my background in other languages let me pick it up
+                                            within a week — enough to follow what agents and teammates write and ask the
+                                            right questions. My focus is the boundaries: the API and FFI layer, the data
+                                            model, and the numbers behind each decision. <i>Used daily since 2026.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -363,39 +382,14 @@ const Index = () => (
                                             </g>
                                         </svg>
                                     </div>
-                                    <div className='title'>React</div>
+                                    <div className='title'>React & React&nbsp;Native</div>
                                     <div className='text'>
                                         <p>
-                                            Expert on React internals, rendering and perf, and component composition.
-                                            Maintain company-wide component libraries and run cross-team component
-                                            sharing via Module Federation — the kind of infrastructure that keeps dozens
-                                            of developers unblocked. <i>10+ years of active work experience.</i>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            <div className='services-col'>
-                                <div className='services-item'>
-                                    <div className='icon'>
-                                        <svg
-                                            xmlns='http://www.w3.org/2000/svg'
-                                            viewBox='-11.5 -10.23174 23 20.46348'
-                                            width='64'>
-                                            <circle cx='0' cy='0' r='2.05' fill='#61dafb' />
-                                            <g stroke='#61dafb' strokeWidth='1' fill='none'>
-                                                <ellipse rx='11' ry='4.2' />
-                                                <ellipse rx='11' ry='4.2' transform='rotate(60)' />
-                                                <ellipse rx='11' ry='4.2' transform='rotate(120)' />
-                                            </g>
-                                        </svg>
-                                    </div>
-                                    <div className='title'>React Native</div>
-                                    <div className='text'>
-                                        <p>
-                                            Advanced expertise in React&nbsp;Native and Expo. Led a React-web-to-React
-                                            Native migration ground-up — design system, CI/CD, over-the-air delivery —
-                                            compressing deployment, review, and testing cycles without sacrificing
-                                            quality. <i>6+ years of active work experience.</i>
+                                            React internals, rendering performance, and component design, on the web and
+                                            on mobile with Expo. I maintain company-wide component libraries shared
+                                            across teams with Module Federation, and led a migration from React web to
+                                            React&nbsp;Native from the ground up — design system, CI/CD, over-the-air
+                                            updates. <i>10+ years of React, 6+ years of React&nbsp;Native.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -419,9 +413,9 @@ const Index = () => (
                                         <p>
                                             I own backend services end-to-end: BFFs with server-to-server APIs, a crypto
                                             chain indexer, image upload and resize pipelines, and a cross-team GraphQL
-                                            Federation Router. Temporal for durable workflows, Helm and Terraform for
-                                            the infra, Prometheus, Grafana, Datadog, and Jaeger for observability.{' '}
-                                            <i>10+&nbsp;years of active work experience.</i>
+                                            Federation Router. Temporal for long-running workflows, Helm and Terraform
+                                            for infrastructure, Prometheus, Grafana, Datadog, and Jaeger for
+                                            observability. <i>10+&nbsp;years of work experience.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -465,12 +459,10 @@ const Index = () => (
                                     <div className='title'>GraphQL & Federation</div>
                                     <div className='text'>
                                         <p>
-                                            Expert in client-centric services with GraphQL and Federation across the
-                                            Apollo and Cosmo toolchains. Most recent work: designed and shipped a
-                                            federated schema spanning 4 services across 4 teams as the cross-team
-                                            contract layer. Authored ADRs covering schema ownership, deprecation policy,
-                                            and query-complexity governance.{' '}
-                                            <i>6+ years of integration experience across multiple companies.</i>
+                                            GraphQL and Federation with Apollo and Cosmo. Most recently I designed and
+                                            shipped a federated schema across 4 services and 4 teams; it is the contract
+                                            between the teams. Wrote ADRs on schema ownership, deprecation, and
+                                            query-complexity limits. <i>6+ years, across several companies.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -488,11 +480,10 @@ const Index = () => (
                                     <div className='title'>Databases & Storage</div>
                                     <div className='text'>
                                         <p>
-                                            Comfortable across Postgres, MongoDB, Redis, ClickHouse, SQLite, and object
-                                            storage on S3 and R2. Work the full lifecycle — schema design, index tuning,
-                                            query optimization, and migrations under live load — with an eye for when
-                                            the right answer is a different data model rather than a bigger index.{' '}
-                                            <i>10+ years of active work experience.</i>
+                                            Postgres, MongoDB, Redis, ClickHouse, SQLite, and object storage on S3 and
+                                            R2. Schema design, index tuning, query optimization, and migrations on live
+                                            data. Sometimes the right fix is a different data model, not a bigger index.{' '}
+                                            <i>10+ years of work experience.</i>
                                         </p>
                                     </div>
                                 </div>
@@ -510,10 +501,10 @@ const Index = () => (
                                     <div className='title'>Security & Supply Chain</div>
                                     <div className='text'>
                                         <p>
-                                            Authored the company-wide npm supply-chain policy: private Nexus + Snyk with
-                                            alerting + CI validation + Renovate with a min-release-age of 7 days. AI
-                                            agents behind a containerized runtime. Operate comfortably under SOC2, GDPR,
-                                            and PCI constraints.
+                                            Wrote the company-wide npm supply-chain policy: a private Nexus, Snyk with
+                                            alerts, checks in CI, and Renovate with a 7-day minimum release age. AI
+                                            agents run only in containers. Used to working under SOC2, GDPR, and PCI
+                                            rules.
                                         </p>
                                     </div>
                                 </div>
@@ -531,11 +522,10 @@ const Index = () => (
                                     <div className='title'>Platform Migrations</div>
                                     <div className='text'>
                                         <p>
-                                            Brownfield specialist. I know when not to rewrite. When rewriting is the
-                                            right call, I orchestrate migrations with Claude&nbsp;Code as a force
-                                            multiplier: React web to React&nbsp;Native + Expo (greenfield the client,
-                                            port the logic), Webpack to Vite, Redux to Zustand. Each rewrite ships under
-                                            tight test coverage.
+                                            I don&apos;t rewrite for fun. When a rewrite is the right call, I run it
+                                            with Claude&nbsp;Code doing most of the typing: React web to
+                                            React&nbsp;Native + Expo (new client, ported logic), Webpack to Vite, Redux
+                                            to Zustand. Every migration ships with strong test coverage.
                                         </p>
                                     </div>
                                 </div>
@@ -642,19 +632,27 @@ const Index = () => (
                                     </div>
                                     <div className='text'>
                                         <p>
-                                            Lead a team of 5 on a React&nbsp;Native mobile application within a
-                                            25-engineer organization (4 teams), working toward the initial product
-                                            release. Designed and shipped a federated GraphQL schema spanning 4 services
-                                            as the cross-team contract layer, and own the GraphQL/BFF layer. Drove the
-                                            chain-indexer direction end to end: authored an offline-first event-log
-                                            architecture, made the cost and trade-off case against the platform
-                                            alternative (77% lower cost at 1M users), and led the migration from
-                                            SubQuery to an on-device Rust core sdk, de-risked with parity tooling and
-                                            mainnet runs. Authored the company-wide AI agent development playbook —
-                                            containerized Claude&nbsp;Code, in-house skills and rule packs, test-gated
-                                            delegation, and the #ai-workbench channel. Extended the ADR stack with
-                                            AI-governance and npm supply-chain ADRs. Tech: React&nbsp;Native,
-                                            TypeScript, Rust, GraphQL Federation, Node.js, Temporal, Postgres.
+                                            Lead a team of 5 building a React&nbsp;Native app in a 25-engineer
+                                            organization (4 teams), working toward the first product release. Designed
+                                            and shipped the federated GraphQL schema across 4 services — the contract
+                                            between the teams — and own the GraphQL/BFF layer.
+                                        </p>
+                                        <p>
+                                            Owned the chain indexer from evaluation to delivery: built and benchmarked a
+                                            competing prototype in 3 days (77% lower cost at 1M users) to give the CTO
+                                            hard data; several of its ideas went into the final design. Then took the
+                                            CTO&apos;s Rust core SDK from proof of concept to a real product — the
+                                            shared core of our 3 mobile apps and a safety layer for managers and
+                                            designers building UIs — and led the migration from SubQuery across 8
+                                            repositories, proven safe by shadow-running both indexers side by side and
+                                            comparing every result, plus mainnet test runs.
+                                        </p>
+                                        <p>
+                                            Wrote the company-wide AI development playbook: Claude&nbsp;Code in
+                                            containers, in-house skills and rule packs, test-gated delegation, and the
+                                            #ai-workbench channel. Added ADRs for AI governance and the npm supply
+                                            chain. Tech: React&nbsp;Native, TypeScript, Rust, GraphQL Federation,
+                                            Node.js, Temporal, Postgres.
                                         </p>
                                     </div>
                                 </div>
@@ -666,13 +664,12 @@ const Index = () => (
                                     </div>
                                     <div className='text'>
                                         <p>
-                                            Led a team of 5 within a 20-engineer organization (4 teams) to design and
-                                            deploy a high-performance React&nbsp;Native mobile application. Managed the
-                                            full development cycle — from production to deployment — while driving the
-                                            company-wide GraphQL initiative. Wrote ADRs about federation schema, scoped
-                                            GraphQL queries, deprecation policy, schema isolation, and many others. The
-                                            product did not exit its trial phase following a significant shift in the US
-                                            market. Tech: React&nbsp;Native, TypeScript, GraphQL, Node.js.
+                                            Led a team of 5 in a 20-engineer organization (4 teams) to build a fast
+                                            React&nbsp;Native app. Owned the full cycle from design to production and
+                                            drove the company-wide GraphQL initiative. Wrote ADRs on federation schema,
+                                            scoped queries, deprecation policy, and schema isolation. The product never
+                                            left its trial phase after a big shift in the US market. Tech:
+                                            React&nbsp;Native, TypeScript, GraphQL, Node.js.
                                         </p>
                                     </div>
                                 </div>
@@ -683,15 +680,15 @@ const Index = () => (
                                 <div className='history-item'>
                                     <div className='date'>Feb 2021 - Mar 2024</div>
                                     <div className='name'>ARRIVAL Germany</div>
-                                    <div className='subname'>
-                                        Principal Frontend Engineer. Promoted from Senior Frontend Engineer
-                                    </div>
+                                    <div className='subname'>Principal Frontend Engineer, promoted from Senior</div>
                                     <div className='text'>
                                         <p>
-                                            Architecture and development of projects for ARRIVAL factories,
-                                            robofacturing design and DSL. Authored multiple ADRs with impact on all
-                                            engineering teams. Development of internal design system library. Tech:
-                                            TypeScript, Node.js, React.js, GraphQL
+                                            Led the company-wide design system: 40 developers in 6 of 8 teams, 9/10
+                                            satisfaction. Led a GraphQL initiative for ~80 developers that cut API
+                                            documentation lookup from 30 to 5 minutes and replaced 7 duplicated
+                                            endpoints. Architecture for ARRIVAL factories, robofacturing design, and
+                                            DSL. Wrote ADRs that affected all engineering teams. Tech: TypeScript,
+                                            Node.js, React, GraphQL.
                                         </p>
                                     </div>
                                 </div>
@@ -701,10 +698,11 @@ const Index = () => (
                                     <div className='subname'>Senior JavaScript Developer, Tech Leader</div>
                                     <div className='text'>
                                         <p>
-                                            Architecture and development of 4 generations of company products. Studio –
-                                            visual IDE. Assistant – mobile automation runner. Marketplace – space for
-                                            assistant automation skills. Tech: TypeScript, React Native, Node.js,
-                                            React.js, GraphQL
+                                            Designed and built 4 generations of the company&apos;s products in an
+                                            8-engineer team: Studio (visual IDE), Assistant (mobile automation runner),
+                                            and Marketplace (automation skills). Ran 20+ interviews, hired and onboarded
+                                            5 frontend developers. Tech: TypeScript, React&nbsp;Native, Node.js, React,
+                                            GraphQL.
                                         </p>
                                     </div>
                                 </div>
@@ -714,9 +712,8 @@ const Index = () => (
                                     <div className='subname'>Senior JavaScript Developer</div>
                                     <div className='text'>
                                         <p>
-                                            Development of company key product – Campaign Suite! Helping Junior
-                                            developers to grow. Tech: JavaScript, CSS3/HTML5, Twitter Flight, React.js,
-                                            BEM
+                                            Built the company&apos;s main product, Campaign Suite, and helped junior
+                                            developers grow. Tech: JavaScript, CSS3/HTML5, Twitter Flight, React, BEM.
                                         </p>
                                     </div>
                                 </div>
@@ -726,10 +723,10 @@ const Index = () => (
                                     <div className='subname'>Senior JavaScript Developer, Tech Leader</div>
                                     <div className='text'>
                                         <p>
-                                            Active development of Yandex Mail, Yandex Weather, Yandex Chat and Yandex
-                                            Taxi. Thanks to Yandex I was conduct a number of talks at major Russian and
-                                            European conferences. Taught JavaScript and other web technologies for 2
-                                            years at Yandex Interface School.
+                                            Front-end architecture for Yandex.Taxi in a 5-person team; cut mobile
+                                            startup time by 50% on old devices. Worked on Yandex Mail, Weather, and
+                                            Chat. Taught JavaScript and web technologies at Yandex Interface School for
+                                            2 years, and spoke at conferences in Russia, Europe, and India.
                                         </p>
                                     </div>
                                 </div>
@@ -738,14 +735,14 @@ const Index = () => (
                                     <div className='name'>Various companies</div>
                                     <div className='subname'>Senior JavaScript Developer</div>
                                     <div className='text'>
-                                        Follow my{' '}
+                                        See my{' '}
                                         <a
                                             target='_blank'
                                             rel='noreferrer'
                                             href='https://www.linkedin.com/in/azproduction/en/'>
-                                            Linkedin
+                                            LinkedIn
                                         </a>{' '}
-                                        to find more.
+                                        for more.
                                     </div>
                                 </div>
                             </div>
