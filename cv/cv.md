@@ -13,7 +13,7 @@ Crypto Start-Up (undisclosed for personal security) April 2025 – Present; Berl
 
 - **Team & Delivery:** Lead a team of 5 on a React Native mobile application within a 25-engineer organization (4 teams), working toward the initial product release.
 - **Cross-Team Contracts:** Designed and shipped a federated GraphQL schema spanning 4 services across 4 teams as the cross-team contract layer. Authored ADRs covering schema ownership, deprecation policy, and query-complexity governance.
-- **End Ownership:** Maintain the GraphQL/BFF layer and a crypto chain indexer. Stack: React Native, TypeScript, GraphQL Federation, Node.js, Temporal, SubQuery, Postgres.
+- **Chain Indexer:** Drove the indexer direction: authored an offline-first event-log architecture and made the trade-off case against the platform alternative (77% lower cost at 1M users). Led the migration from SubQuery to an on-device Rust core across 8 repos, de-risked with parity tooling and mainnet runs.
 - **AI Agent Playbook:** Authored the company-wide AI agent development playbook - Docker-sandboxed Claude Code with iptables-allowlisted network, 8 in-house skills, on-demand rule packs, memory MCP, and Chrome/Playwright/iOS Simulator MCPs. Run multi-agent pipelines with cross-agent reviews, isolated test containers, and visual diffs as verifiable signals. Outcome: developers ship x3 more features; bug repros shared across teams in under 30 minutes; overnight migrations and long-running research handled by agents. Extended the ADR stack with AI-governance and npm supply-chain policies.
 
 ### Staff Frontend Engineer, Tech Leader
@@ -60,5 +60,4 @@ Kalashnikov Izhevsk State Technical University [inter.istu.ru](https://inter.ist
 
 ## Social profiles and links
 
-LinkedIn profile: [linkedin.com/in/azproduction/en](https://linkedin.com/in/azproduction/en) Github: [github.com/azproduction](https://github.com/azproduction)
-Website: [azproduction.me](https://azproduction.me)
+LinkedIn: [linkedin.com/in/azproduction/en](https://linkedin.com/in/azproduction/en) Github: [github.com/azproduction](https://github.com/azproduction) Website: [azproduction.me](https://azproduction.me)

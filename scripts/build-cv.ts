@@ -24,6 +24,9 @@ body {
     font-size: 11pt;
     line-height: 1.3227;
     color: #000;
+    /* Google Docs splits paragraphs across pages freely; Chrome's defaults (2/2) push whole blocks over. */
+    orphans: 1;
+    widows: 1;
 }
 p, ul { margin: 0 0 12pt; }
 a { color: #1155cc; text-decoration: underline; }
