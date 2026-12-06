@@ -30,13 +30,13 @@ ARRIVAL (NASDAQ:ARVL) [arrival.com](https://arrival.com/) February 2021 – Marc
 
 - **Design System Ownership:** Led the company-wide design system used by 40 developers across 6 of 8 teams. Reached a 9/10 satisfaction rating through regular feedback loops and visual regression, compatibility, and E2E testing.
 - **GraphQL Transformation:** Led a GraphQL initiative benefiting ~80 developers – reducing API documentation lookup from 30 to 5 minutes and consolidating 7 duplicated endpoints. Authored multiple ADRs with impact on all engineering teams.
-- **Scope:** Architecture and development for ARRIVAL factories, robofacturing design, and DSL. Tech: TypeScript, Node.js, React, GraphQL.
+- **Internal Tools:** Built an online IDE for the in-house assembly language: a debugger like Chrome DevTools, with stepping and state inspection, used by engineers, integrators, and factory staff. Tech: TypeScript, Node.js, React, GraphQL.
 
 ### Senior JavaScript Developer, Tech Leader
 
 Matterway (ex-Productive Mobile) [matterway.io](https://matterway.io/) February 2015 – February 2021; Berlin, DE
 
-Designed and maintained four successive generations of flagship products (Studio — visual IDE, Assistant — mobile automation runner, Marketplace) as part of an 8-engineer team. Conducted 20+ interviews; recruited and onboarded 5 frontend developers. Tech: TypeScript, React Native, Node.js, React, GraphQL.
+Designed and maintained four generations of flagship products (Studio — visual IDE, Assistant — mobile automation runner, Marketplace) in an 8-engineer team. Conducted 20+ interviews; recruited and onboarded 5 frontend developers. Tech: TypeScript, React Native, Node.js, React, GraphQL.
 
 ### Senior JavaScript Developer, Tech Leader
 
